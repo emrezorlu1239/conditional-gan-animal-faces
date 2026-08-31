@@ -1,0 +1,12 @@
+{
+  "checkpoint_evaluated": "cgan_epoch_035.pt",
+  "fid_score": 171.11,
+  "num_fid_samples": 1000,
+  "classes": [
+    "cat",
+    "dog",
+    "wild"
+  ],
+  "image_resolution": "64x64",
+  "device": "cuda"
+}
