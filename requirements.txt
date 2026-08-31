@@ -1,0 +1,19 @@
+﻿# Core Deep Learning
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.7.0+cu128
+torchvision==0.22.0+cu128
+torchaudio==2.7.0+cu128
+
+# Image Processing & Utilities
+numpy>=1.26.0
+pillow>=10.0.0
+matplotlib>=3.8.0
+tqdm>=4.66.0
+torchinfo>=1.8.0
+scipy>=1.11.0
+
+# Evaluation & Metrics
+pytorch-fid>=0.3.0
+
+# Interactive Demo UI
+gradio>=4.20.0

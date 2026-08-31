@@ -1,0 +1,42 @@
+﻿# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual Environments
+venv/
+env/
+.env/
+*.venv/
+
+# Large Datasets & Raw/Processed Data
+data/raw/
+data/processed/
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.png
+data/**/*.zip
+data/**/*.tar.gz
+
+# Trained Model Weights & Checkpoints (Large Files -> GitHub Releases)
+models/checkpoints/*.pt
+models/checkpoints/*.pth
+models/checkpoints/*.onnx
+models/checkpoints/*.bin
+*.pt
+*.pth
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Logs & Temporary files
+*.log
+runs/
+.pytest_cache/
